@@ -9,7 +9,6 @@ import android.util.Log
 import android.util.TypedValue
 import android.widget.RemoteViews
 import com.mychuannong.app.R
-import com.mychuannong.app.core.network.MyResponse
 import com.mychuannong.app.feature.common.ui.ElectronicActivity
 import com.mychuannong.app.school.CampusCardHelper
 import com.tencent.mmkv.MMKV

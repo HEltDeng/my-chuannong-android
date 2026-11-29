@@ -6,7 +6,6 @@ import com.mychuannong.app.feature.common.contract.ExamArrangementContract
 import com.mychuannong.app.feature.common.data.local.mmkv.ExamArrangementCache
 import com.mychuannong.app.feature.common.ui.adapter.model.Exam
 import com.mychuannong.app.school.education.data.remote.model.ExamArrange
-import com.mychuannong.app.school.education.data.remote.services.ExamArrangeService
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.receiveAsFlow

@@ -19,7 +19,6 @@ import com.mychuannong.app.overview.ui.model.OverviewUiState
 import com.mychuannong.app.utils.NetworkUtil
 import com.mychuannong.app.school.scoreSummaryFields
 import com.mychuannong.app.school.education.data.remote.model.ExamArrange
-import com.mychuannong.app.school.education.data.remote.services.ExamArrangeService
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.text.SimpleDateFormat
