@@ -3,11 +3,7 @@ package com.mychuannong.app.common.cache
 import com.mychuannong.app.feature.calendar.data.local.SemesterCalendarCache
 import com.mychuannong.app.feature.calendar.data.repository.SemesterCalendarRepository
 import com.mychuannong.app.school.education.data.remote.EducationHelper
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.withContext
 import java.text.SimpleDateFormat
-import java.util.Calendar
-import java.util.Locale
 import java.util.TimeZone
 import java.time.LocalDate
 import java.time.ZoneId

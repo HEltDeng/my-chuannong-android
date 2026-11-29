@@ -4,7 +4,6 @@ import com.mychuannong.app.feature.common.compose_ui.FunctionDestination
 import com.mychuannong.app.core.web.isOfficialWebsiteUrl
 import com.mychuannong.app.overview.ui.compose.isScoreMetricId
 import java.io.File
-import java.security.MessageDigest
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

@@ -5,7 +5,7 @@
   const overlay = document.getElementById('overlay-root');
   const categoryIcons = { '自行车': 'bike', '书籍': 'book', '电动车': 'zap', '四六级耳机': 'headphones', '宿舍用品': 'lamp', '数码产品': 'laptop', '其他': 'package' };
   const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
-  const icon = (name, extra = '') => `<img class="icon ${extra}" src="./icons/${name}.svg" alt="" aria-hidden="true">`;
+  const icon = (name, extra = '') => `<img class="icon ${esc(extra)}" src="./icons/${esc(name)}.svg" alt="" aria-hidden="true">`;
   const newDraft = () => ({ clientId: crypto.randomUUID(), title: '', description: '', category: '书籍', campus: '雅安校区', images: [], wechat: '', phone: '' });
   const state = { tab: 'sell', campus: ALL_CAMPUSES, category: '全部', query: '', searchOpen: false, drafts: { sell: newDraft(), want: newDraft() }, edit: null, mineFilter: 'all', deleteId: null, deleting: false, sheet: null, beforeFocus: null, publishing: false, processingImages: false };
   let store, lastRoute = null, toastTimer;
@@ -44,7 +44,7 @@
     // Replace the handler so opening another post cannot retain the previous post id.
     viewer.onclick=e=>{const b=e.target.closest('[data-viewer]');if(!b)return;if(b.dataset.viewer==='close')viewer.close();else showImage(viewer.dataset.post,Number(b.dataset.index));};
     viewer.dataset.post=id;
-    viewer.innerHTML=`<header><span>${index+1} / ${item.images.length}</span><button data-viewer="previous" data-index="${index-1}" ${index===0?'disabled':''}>上一张</button><button data-viewer="next" data-index="${index+1}" ${index===item.images.length-1?'disabled':''}>下一张</button><button data-viewer="close">关闭大图</button></header><div><img src="${item.images[index]}" alt="第 ${index+1} 张完整图片"></div>`;
+    viewer.innerHTML=`<header><span>${index+1} / ${item.images.length}</span><button data-viewer="previous" data-index="${index-1}" ${index===0?'disabled':''}>上一张</button><button data-viewer="next" data-index="${index+1}" ${index===item.images.length-1?'disabled':''}>下一张</button><button data-viewer="close">关闭大图</button></header><div><img src="${esc(item.images[index])}" alt="第 ${index+1} 张完整图片"></div>`;
     if(!viewer.open)viewer.showModal();
   }
 
@@ -118,8 +118,8 @@
     return `<div class="person"><span class="avatar">${esc(item.ownerName.slice(0, 1))}</span><span class="person-name">${esc(item.ownerName)}</span><time datetime="${new Date(item.createdAt).toISOString()}">${relativeTime(item.createdAt)}</time></div>`;
   }
   function photograph(item, full = false) {
-    if (item.images.length) return `<img class="product-photo" src="${item.images[0]}" alt="${esc(item.title)}的图片" ${full ? '' : 'loading="lazy"'}>`;
-    if (item.illustration) return `<div class="product-photo sample-photo cover-${item.illustration}" role="img" aria-label="${esc(item.category)}插画">${icon(item.illustration)}</div>`;
+    if (item.images.length) return `<img class="product-photo" src="${esc(item.images[0])}" alt="${esc(item.title)}的图片" ${full ? '' : 'loading="lazy"'}>`;
+    if (item.illustration) return `<div class="product-photo sample-photo cover-${esc(item.illustration)}" role="img" aria-label="${esc(item.category)}插画">${icon(item.illustration)}</div>`;
     return `<div class="product-photo no-photo">${icon(categoryIcons[item.category] || 'image')}<span>暂无图片</span></div>`;
   }
   function renderSearch() {
@@ -185,7 +185,7 @@
   function renderDetail(item) {
     app.innerHTML = `<main class="wrap">${item.mine?`<div class="review-detail">${reviewBadge(item)}<span>${item.status==='PUBLISHED'?'其他同学可以查看':'仅自己可见'}</span>${reviewReason(item)}</div>`:''}
       ${store.online&&!item.mine?`<div class="community-actions"><button data-action="report-post" data-id="${esc(item.id)}">举报内容</button>${item.ownerId?`<button data-action="block-author" data-id="${esc(item.id)}">屏蔽发布者</button>`:''}</div>`:''}
-      ${item.images.length?`<div class="detail-gallery">${item.images.map((source,index)=>`<button data-action="photo" data-id="${esc(item.id)}" data-index="${index}" aria-label="查看第 ${index+1} 张完整图片"><img class="product-photo" src="${source}" alt="${esc(item.title)}的第${index+1}张图片"><span>${index+1} / ${item.images.length} · 点击查看大图</span></button>`).join('')}</div>`:''}
+      ${item.images.length?`<div class="detail-gallery">${item.images.map((source,index)=>`<button data-action="photo" data-id="${esc(item.id)}" data-index="${index}" aria-label="查看第 ${index+1} 张完整图片"><img class="product-photo" src="${esc(source)}" alt="${esc(item.title)}的第${index+1}张图片"><span>${index+1} / ${item.images.length} · 点击查看大图</span></button>`).join('')}</div>`:''}
       <section class="panel"><span class="tag">${item.type==='sell'?'出售':'求购'}</span><h2>${esc(item.title)}</h2><div class="info"><span class="tag">${esc(item.campus)}</span><span class="tag">${esc(item.category)}</span><span class="muted">${relativeTime(item.createdAt)}提交</span></div><p class="body">${esc(item.description)}</p></section>
       <section class="panel"><div class="owner"><span class="avatar">${esc(item.ownerName.slice(0,1))}</span><div><h3>${esc(item.ownerName)}</h3><p class="muted">${esc(item.campus)}</p></div></div><h3 class="contact-heading">联系方式</h3>${contactDetails(item)}</section></main>`;
   }
@@ -213,7 +213,7 @@
     const node = document.getElementById('photo-grid');
     if (!node) return;
     const images = currentDraft().images;
-    node.innerHTML = images.map((image, index) => `<div class="photo-thumb"><img src="${image}" alt="待发布的第${index + 1}张图片"><button type="button" class="photo-remove" data-action="remove-photo" data-index="${index}" aria-label="移除第${index + 1}张图片">${icon('x')}</button></div>`).join('') + (images.length < 4 ? `<button type="button" class="photo-add" data-action="add-photo" ${state.processingImages ? 'disabled' : ''}>${icon('image-plus')}<span>${state.processingImages ? '处理中…' : '添加图片'}</span></button>` : '');
+    node.innerHTML = images.map((image, index) => `<div class="photo-thumb"><img src="${esc(image)}" alt="待发布的第${index + 1}张图片"><button type="button" class="photo-remove" data-action="remove-photo" data-index="${index}" aria-label="移除第${index + 1}张图片">${icon('x')}</button></div>`).join('') + (images.length < 4 ? `<button type="button" class="photo-add" data-action="add-photo" ${state.processingImages ? 'disabled' : ''}>${icon('image-plus')}<span>${state.processingImages ? '处理中…' : '添加图片'}</span></button>` : '');
   }
   async function readPhoto(file) {
     if (!['image/jpeg', 'image/png', 'image/webp', 'image/gif'].includes(file.type) || file.size > 12 * 1024 * 1024) throw new Error('请选择 12MB 以内的 JPG、PNG 或 WebP 图片。');

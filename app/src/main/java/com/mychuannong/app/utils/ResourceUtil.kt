@@ -2,8 +2,6 @@ package com.mychuannong.app.utils
 
 import android.content.res.Resources
 import android.graphics.BitmapFactory
-import android.util.Log
-import android.view.ViewTreeObserver
 import android.widget.ImageView
 import androidx.annotation.ColorRes
 import androidx.annotation.DimenRes

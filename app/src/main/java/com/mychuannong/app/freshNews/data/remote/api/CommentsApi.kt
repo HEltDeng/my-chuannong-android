@@ -5,7 +5,6 @@ import com.mychuannong.app.freshNews.data.local.mmkv.model.Level1Comments
 import com.mychuannong.app.freshNews.data.local.mmkv.model.Level2Comments
 import com.mychuannong.app.freshNews.data.local.mmkv.model.LevelCommentRequest
 import com.mychuannong.app.freshNews.data.remote.dto.CommonResult
-import com.google.gson.annotations.SerializedName
 import com.tencent.mmkv.MMKV.pageSize
 import retrofit2.http.Body
 import retrofit2.http.GET

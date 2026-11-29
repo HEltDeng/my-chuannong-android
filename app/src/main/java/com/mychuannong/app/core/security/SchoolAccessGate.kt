@@ -9,7 +9,6 @@ import com.mychuannong.app.common.data.local.mmkv.StudentInfoManager
 import com.mychuannong.app.core.privacy.PrivacyConsentManager
 import com.mychuannong.app.school.SicauJiaowuSessionVault
 import com.mychuannong.app.settings.ui.BindingUserActivity
-import com.mychuannong.app.school.SicauWebVpnActivity
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob

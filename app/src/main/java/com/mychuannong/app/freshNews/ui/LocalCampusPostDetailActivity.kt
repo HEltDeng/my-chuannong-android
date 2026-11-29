@@ -11,7 +11,6 @@ import com.mychuannong.app.core.Route
 import com.mychuannong.app.core.theme.AppSkinTheme
 import com.mychuannong.app.feature.lostfound.ui.LostFoundActivity
 import com.mychuannong.app.freshNews.data.local.mmkv.CampusCommunityLocalStore
-import com.mychuannong.app.freshNews.data.local.model.LostFoundStatus
 import com.mychuannong.app.freshNews.ui.compose.LocalCampusPostDetailScreen
 
 class LocalCampusPostDetailActivity : ComponentActivity() {

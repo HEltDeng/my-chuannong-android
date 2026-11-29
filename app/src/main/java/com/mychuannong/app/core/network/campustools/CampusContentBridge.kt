@@ -4,7 +4,6 @@ import android.net.Uri
 import android.webkit.JavascriptInterface
 import android.webkit.WebResourceResponse
 import com.google.gson.Gson
-import com.google.gson.JsonElement
 import com.google.gson.JsonObject
 import com.google.gson.JsonParser
 import com.mychuannong.app.BuildConfig

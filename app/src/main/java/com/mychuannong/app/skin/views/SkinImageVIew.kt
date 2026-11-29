@@ -2,7 +2,6 @@ package com.mychuannong.app.skin.views
 
 import android.content.Context
 import android.util.AttributeSet
-import android.util.Log
 import androidx.appcompat.widget.AppCompatImageView
 import com.mychuannong.app.skin.SkinAttributeProvider
 import com.mychuannong.app.skin.SkinManager

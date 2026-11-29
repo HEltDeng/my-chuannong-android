@@ -1,7 +1,6 @@
 package com.mychuannong.app.freshNews.data.remote.api
 
 import com.mychuannong.app.freshNews.data.local.mmkv.model.FreshNews
-import com.mychuannong.app.freshNews.data.local.mmkv.model.FreshNewsItem
 import com.mychuannong.app.freshNews.data.local.mmkv.model.FreshNewsResponse
 import com.mychuannong.app.freshNews.data.remote.dto.CommonResult
 import okhttp3.MediaType.Companion.toMediaType

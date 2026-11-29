@@ -9,16 +9,11 @@ import com.mychuannong.app.common.cache.CommonInfo
 import com.mychuannong.app.common.data.local.mmkv.StudentInfoManager
 import com.mychuannong.app.core.PlanetApplication
 import com.mychuannong.app.core.network.ApiResponse
-import com.mychuannong.app.core.security.SchoolSessionCoordinator
-import com.mychuannong.app.core.security.SchoolSessionResult
-import com.mychuannong.app.core.security.SchoolSessionState
 import com.mychuannong.app.feature.common.data.local.entity.TimeTableMySubject
 import com.mychuannong.app.feature.common.data.local.room.database.CoursesDataBase
 import com.mychuannong.app.feature.common.data.remote.dto.Course
 import com.mychuannong.app.feature.timetable.ui.entity.TimeTableUiState
-import com.mychuannong.app.school.core.Resource
 import com.mychuannong.app.school.education.data.remote.EducationHelper
-import com.mychuannong.app.school.education.data.remote.model.CourseScheduleData
 import com.google.gson.Gson
 import com.google.gson.reflect.TypeToken
 import com.tencent.mmkv.MMKV

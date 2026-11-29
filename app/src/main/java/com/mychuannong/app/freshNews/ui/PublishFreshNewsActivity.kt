@@ -9,9 +9,6 @@ import android.graphics.drawable.Drawable
 import android.net.Uri
 import android.os.Bundle
 import android.os.Environment
-import android.os.Handler
-import android.os.Looper
-import android.os.MessageQueue
 import android.provider.MediaStore
 import android.text.Editable
 import android.text.TextWatcher
@@ -37,7 +34,6 @@ import com.mychuannong.app.core.PlanetApplication
 import com.mychuannong.app.databinding.ActivityPublishFreshNewsBinding
 import com.mychuannong.app.freshNews.contract.FreshNewsContract
 import com.mychuannong.app.freshNews.viewModel.FreshNewsViewModel
-import com.mychuannong.app.utils.PlanetConst
 import com.mychuannong.app.utils.singleClick
 import com.mychuannong.app.widget.dialog.PhotoPickerDialog
 import com.mychuannong.app.widget.view.CustomToast

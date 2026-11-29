@@ -21,7 +21,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
 import com.mychuannong.app.base.ComposeActivity
 import com.mychuannong.app.core.theme.AppTheme
-import com.mychuannong.app.school.SchoolPageTopBar
 import com.mychuannong.app.school.SchoolWebPolicy
 import com.mychuannong.app.school.SchoolWebSessions
 import com.mychuannong.app.school.*

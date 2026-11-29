@@ -10,7 +10,6 @@ import com.mychuannong.app.common.data.local.mmkv.StudentInfoManager
 import com.mychuannong.app.common.data.local.mmkv.UserInfoManager
 import com.mychuannong.app.common.redux.action.UserAction
 import com.mychuannong.app.common.redux.state.UserState
-import com.mychuannong.app.core.PlanetApplication
 import com.mychuannong.app.core.Store
 import com.mychuannong.app.core.security.SchoolSessionCoordinator
 import com.mychuannong.app.core.security.SchoolSessionResult
