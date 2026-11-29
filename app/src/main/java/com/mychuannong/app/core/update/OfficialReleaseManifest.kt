@@ -2,10 +2,6 @@ package com.mychuannong.app.core.update
 
 import com.google.gson.annotations.SerializedName
 import com.mychuannong.app.core.network.campustools.RemoteAppVersion
-import java.util.concurrent.TimeUnit
-import okhttp3.OkHttpClient
-import retrofit2.Retrofit
-import retrofit2.converter.gson.GsonConverterFactory
 import retrofit2.http.GET
 import retrofit2.http.Query
 

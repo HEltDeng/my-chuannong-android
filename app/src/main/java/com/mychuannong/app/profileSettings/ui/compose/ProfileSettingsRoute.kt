@@ -4,7 +4,6 @@ import androidx.compose.foundation.layout.Arrangement
 
 import android.content.Intent
 import android.net.Uri
-import android.provider.Settings
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
@@ -28,8 +27,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.AccountCircle
-import androidx.compose.material.icons.outlined.ArrowBack
-import androidx.compose.material.icons.outlined.CalendarMonth
 import androidx.compose.material.icons.outlined.DeleteOutline
 import androidx.compose.material.icons.outlined.Info
 import androidx.compose.material.icons.outlined.KeyboardArrowRight
@@ -71,7 +68,6 @@ import coil.compose.AsyncImage
 import coil.request.ImageRequest
 import com.mychuannong.app.R
 import com.mychuannong.app.common.data.local.mmkv.StudentInfoManager
-import com.mychuannong.app.common.data.local.mmkv.UserInfoManager
 import com.mychuannong.app.core.PlanetApplication
 import com.mychuannong.app.core.Route
 import com.mychuannong.app.core.network.campustools.AccountSessionState

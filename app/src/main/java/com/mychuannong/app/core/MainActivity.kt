@@ -1,24 +1,16 @@
 package com.mychuannong.app.core
 
-import android.Manifest
 import android.app.Activity
 import android.app.Application
 import android.content.ComponentCallbacks
 import android.content.Intent
 import android.content.res.Configuration
-import android.os.Build
 import android.os.Bundle
-import android.provider.Settings
 import android.util.Log
 import androidx.activity.ComponentActivity
-import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.foundation.layout.*
 import androidx.compose.ui.Modifier
 import androidx.compose.runtime.LaunchedEffect
@@ -29,7 +21,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.lifecycleScope
 import com.mychuannong.app.common.api.DrawerController
-import com.mychuannong.app.BuildConfig
 import com.mychuannong.app.common.cache.CommonInfo
 import com.mychuannong.app.common.pool.TabAnimationPool
 import com.mychuannong.app.common.redux.action.UserAction
@@ -41,7 +32,6 @@ import com.mychuannong.app.core.network.campustools.CampusToolsSession
 import com.mychuannong.app.core.network.campustools.RemoteConfigurationStore
 import com.mychuannong.app.core.notifications.AnnouncementNotificationCoordinator
 import com.mychuannong.app.core.notifications.AnnouncementPopupDialog
-import com.mychuannong.app.core.notifications.NotificationPermissionPreferences
 import com.mychuannong.app.core.privacy.PrivacyConsentManager
 import com.mychuannong.app.core.privacy.PrivacyConsentManager.AppConsentState
 import com.mychuannong.app.core.privacy.PrivacyConsentScreen

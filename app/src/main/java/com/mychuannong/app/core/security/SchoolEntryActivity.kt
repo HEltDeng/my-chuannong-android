@@ -11,7 +11,6 @@ import com.mychuannong.app.core.MainActivity
 import com.mychuannong.app.core.Route
 import com.mychuannong.app.core.privacy.*
 import com.mychuannong.app.core.theme.AppSkinTheme
-import com.mychuannong.app.settings.ui.BindingUserActivity
 
 /** First-use consent only. Returning users route locally without a network interstitial. */
 class SchoolEntryActivity : ComponentActivity() {

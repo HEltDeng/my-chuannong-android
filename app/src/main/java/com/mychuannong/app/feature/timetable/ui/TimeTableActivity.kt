@@ -1,7 +1,5 @@
 package com.mychuannong.app.feature.timetable.ui
 
-import android.appwidget.AppWidgetManager
-import android.content.ComponentName
 import android.content.Intent
 import android.os.Build
 import android.os.Bundle
@@ -17,14 +15,11 @@ import androidx.annotation.RequiresApi
 import androidx.appcompat.app.AppCompatActivity
 import androidx.cardview.widget.CardView
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
-import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -33,7 +28,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
-import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -55,11 +49,9 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import com.mychuannong.app.R
-import com.mychuannong.app.TimeTableAppWidget
 import com.mychuannong.app.common.cache.CommonInfo
 import com.mychuannong.app.common.data.local.mmkv.StudentInfoManager
 import com.mychuannong.app.core.MainActivity
-import com.mychuannong.app.core.Route
 import com.mychuannong.app.core.network.ApiResponse
 import com.mychuannong.app.core.theme.AppSkinTheme
 import com.mychuannong.app.core.theme.AppTheme
@@ -70,13 +62,11 @@ import com.mychuannong.app.feature.timetable.ui.compose.TimeTableCourseUi
 import com.mychuannong.app.feature.timetable.ui.compose.TimeTableDayHeaderUi
 import com.mychuannong.app.feature.timetable.ui.entity.TimeTableUiState
 import com.mychuannong.app.feature.timetable.viewmodel.TimeTableViewModel
-import com.mychuannong.app.widget.dialog.NormalResponseDialog
 import com.mychuannong.app.widget.dialog.TimetableWheelBottomDialog
 import com.google.gson.Gson
 import com.tencent.mmkv.MMKV
 import java.time.LocalDate
 import java.time.ZoneId
-import java.util.Calendar
 
 class TimeTableActivity : AppCompatActivity() {
 

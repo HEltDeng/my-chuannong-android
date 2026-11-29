@@ -21,7 +21,6 @@ import androidx.recyclerview.widget.RecyclerView
 import com.mychuannong.app.R
 import com.mychuannong.app.base.FullScreenActivity
 import com.mychuannong.app.common.data.local.mmkv.StudentInfoManager
-import com.mychuannong.app.core.Route
 import com.mychuannong.app.databinding.ActivityExamArrangementBinding
 import com.mychuannong.app.feature.common.contract.ExamArrangementContract
 import com.mychuannong.app.feature.common.ui.adapter.ExamArrangementAdapter

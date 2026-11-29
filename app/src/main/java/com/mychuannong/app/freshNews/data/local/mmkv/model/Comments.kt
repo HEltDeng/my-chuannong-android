@@ -1,6 +1,5 @@
 package com.mychuannong.app.freshNews.data.local.mmkv.model
 
-import com.mychuannong.app.freshNews.contract.CommentsContract
 import com.google.gson.annotations.SerializedName
 
 data class Level1Comments(

@@ -29,13 +29,10 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
-import androidx.compose.material3.TopAppBar
-import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
@@ -60,7 +57,6 @@ import com.mychuannong.app.feature.mooc.data.model.CourseItem
 import com.mychuannong.app.feature.mooc.data.model.HomeworkItem
 import com.mychuannong.app.feature.mooc.data.model.MoocUiState
 import com.mychuannong.app.feature.mooc.viewmodel.MoocViewModel
-import com.mychuannong.app.school.mooc.data.remote.dto.MoocHomework
 import com.mychuannong.app.school.mooc.data.remote.dto.MoocTest
 import com.mychuannong.app.school.mooc.data.remote.dto.PendingAssignmentCourse
 

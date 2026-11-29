@@ -2,7 +2,6 @@ package com.mychuannong.app.utils
 
 import android.content.Context
 import android.graphics.drawable.Drawable
-import android.util.Log
 import android.view.View
 import android.widget.ImageView
 import androidx.fragment.app.Fragment
